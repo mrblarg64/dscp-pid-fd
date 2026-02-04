@@ -1,0 +1,3 @@
+1.0 - 2026-02-03 - Update readme. Print a bunch of info about TCP connections.
+
+0.1 - 2025-01-17 - Initial release.
